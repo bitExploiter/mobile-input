@@ -1,4 +1,4 @@
-package uk.co.lutraconsulting;
+package co.craftoflow.kfields;
 
 import android.Manifest;
 import android.content.Context;

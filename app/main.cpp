@@ -395,9 +395,9 @@ int main( int argc, char *argv[] )
 
   const QString version = CoreUtils::appVersion();
   // Set up the QSettings environment must be done after qapp is created
-  QCoreApplication::setOrganizationName( "Lutra Consulting" );
-  QCoreApplication::setOrganizationDomain( "lutraconsulting.co.uk" );
-  QCoreApplication::setApplicationName( "Input" ); // used by QSettings
+  QCoreApplication::setOrganizationName( "Craftoflow" );
+  QCoreApplication::setOrganizationDomain( "craftoflow.co" );
+  QCoreApplication::setApplicationName( "KFields" ); // used by QSettings
   QCoreApplication::setApplicationVersion( version );
 
 
@@ -411,7 +411,7 @@ int main( int argc, char *argv[] )
   InputTests tests;
   tests.parseArgs( argc, argv );
 #endif
-  qDebug() << "Mergin Maps App" << version << InputUtils::appPlatform() << "(" << CoreUtils::appVersionCode() << ")";
+  qDebug() << "KFields App" << version << InputUtils::appPlatform() << "(" << CoreUtils::appVersionCode() << ")";
   qDebug() << "Built with QGIS " << VERSION_INT << " and QT " << qVersion();
   qDebug() << "Device uuid " << CoreUtils::deviceUuid();
 

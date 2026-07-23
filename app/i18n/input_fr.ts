@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps a besoin d&apos;une autorisation de stockage pour charger des images depuis la galerie.</translation>
+        <source>KFields needs a storage permission in order to load pictures from gallery</source>
+        <translation>KFields a besoin d&apos;une autorisation de stockage pour charger des images depuis la galerie.</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ Ne sera pas ajouté au projet.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Grille de décalage de datum PROJ requise manquante : %1. Pour les projets récemment téléchargés, veuillez redémarrer Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Grille de décalage de datum PROJ requise manquante : %1. Pour les projets récemment téléchargés, veuillez redémarrer KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Erreur lors de la création d&apos;une opération PROJ personnalisée. Pour les projets récemment téléchargés, veuillez redémarrer Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart KFields.</source>
+        <translation>Erreur lors de la création d&apos;une opération PROJ personnalisée. Pour les projets récemment téléchargés, veuillez redémarrer KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Grilles de décalage de datum PROJ requises manquantes : %1. Pour les projets récemment téléchargés, veuillez redémarrer Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Grilles de décalage de datum PROJ requises manquantes : %1. Pour les projets récemment téléchargés, veuillez redémarrer KFields.</translation>
     </message>
 </context>
 <context>
@@ -3242,8 +3242,8 @@ only allows up to %1 downloaded projects.</source>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Vous pouvez fermer cette page et revenir sur Mergin Maps</translation>
+        <source>You can now close this page and return to KFields</source>
+        <translation>Vous pouvez fermer cette page et revenir sur KFields</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

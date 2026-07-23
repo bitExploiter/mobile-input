@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="263"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps potrzebuje uprawnień aby odczytać zdjęcia z galerii.</translation>
+        <source>KFields needs a storage permission in order to load pictures from gallery</source>
+        <translation>KFields potrzebuje uprawnień aby odczytać zdjęcia z galerii.</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="281"/>
@@ -216,18 +216,18 @@ Nie będzie ono dodane do projektu.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Brak wymaganej siatki przesunięcia danych PROJ: %1. W przypadku nowo pobranego projektu uruchom ponownie Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Brak wymaganej siatki przesunięcia danych PROJ: %1. W przypadku nowo pobranego projektu uruchom ponownie KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Błąd podczas tworzenia niestandardowej operacji PROJ. W przypadku nowo pobranego projektu uruchom ponownie Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart KFields.</source>
+        <translation>Błąd podczas tworzenia niestandardowej operacji PROJ. W przypadku nowo pobranego projektu uruchom ponownie KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Brak wymaganych siatek przesunięcia danych PROJ: %1. W przypadku nowo pobranego projektu uruchom ponownie Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Brak wymaganych siatek przesunięcia danych PROJ: %1. W przypadku nowo pobranego projektu uruchom ponownie KFields.</translation>
     </message>
 </context>
 <context>
@@ -456,7 +456,7 @@ Nie będzie ono dodane do projektu.</translation>
     <message>
         <location filename="../qml/account/MMAccountController.qml" line="150"/>
         <source>I accept the %1Terms and Conditions%3 and %2Privacy Policy%3</source>
-        <translation>Akceptuję %1Warunki korzystania%3 z Mergin i %2Politykę prywatności%3</translation>
+        <translation>Akceptuję %1Warunki korzystania%3 z KFields i %2Politykę prywatności%3</translation>
     </message>
 </context>
 <context>
@@ -617,7 +617,7 @@ Nie będzie ono dodane do projektu.</translation>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="40"/>
         <source>This action will delete your account. If you are a workspace owner, you need to transfer the ownership to somebody else or close the workspace.</source>
-        <translation>Ta akcja usunie twoje konto Mergin Maps. Jeżeli jesteś właścicielem przestrzeni roboczej musisz zmienić właściciela lub ją całkowicie zamknąć.</translation>
+        <translation>Ta akcja usunie twoje konto KFields. Jeżeli jesteś właścicielem przestrzeni roboczej musisz zmienić właściciela lub ją całkowicie zamknąć.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMCloseAccountDialog.qml" line="61"/>
@@ -1575,7 +1575,7 @@ Nie będzie ono dodane do projektu.</translation>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="21"/>
         <source>You need to be signed in to your account in order to synchronise the project.</source>
-        <translation>Aby móc synchronizować projekty, musisz być zalogowany do serwera Mergin Maps.</translation>
+        <translation>Aby móc synchronizować projekty, musisz być zalogowany do serwera KFields.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMMissingAuthDialog.qml" line="22"/>
@@ -1598,7 +1598,7 @@ Nie będzie ono dodane do projektu.</translation>
     <message>
         <location filename="../qml/dialogs/MMNoPermissionsDialog.qml" line="19"/>
         <source>You are not allowed to synchronise your changes in this project. Contact the project owner to assign you the correct permission. If you are the project owner, log in to the dashboard.</source>
-        <translation>Nie możesz synchronizować swoich zmian. Skontaktuj się z właścicielem projektu, aby przydzielił ci odpowiednie uprawnienia. Jeśli jesteś właścicielem projektu, zaloguj się do panelu Mergin Maps.</translation>
+        <translation>Nie możesz synchronizować swoich zmian. Skontaktuj się z właścicielem projektu, aby przydzielił ci odpowiednie uprawnienia. Jeśli jesteś właścicielem projektu, zaloguj się do panelu KFields.</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMNoPermissionsDialog.qml" line="20"/>
@@ -1672,7 +1672,7 @@ Nie będzie ono dodane do projektu.</translation>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="148"/>
         <source>This function is not available on iOS. Your hardware vendor may provide a custom app that connects to the receiver and sets position. The app will still think it is the internal GPS of your phone/tablet.</source>
-        <translation>Ta funkcja jest niedostępna w iOS. Producent urządzenia może udostępniać inną aplikację służącą do łączenia się z odbiornikiem i ustalania położenia. W takim wypadku Mergin Maps będzie traktował to urządzenie jak wbudowany odbiornik twojego telefonu/tabletu.</translation>
+        <translation>Ta funkcja jest niedostępna w iOS. Producent urządzenia może udostępniać inną aplikację służącą do łączenia się z odbiornikiem i ustalania położenia. W takim wypadku KFields będzie traktował to urządzenie jak wbudowany odbiornik twojego telefonu/tabletu.</translation>
     </message>
     <message>
         <location filename="../qml/gps/MMPositionProviderPage.qml" line="173"/>
@@ -2879,8 +2879,8 @@ only allows up to %1 downloaded projects.</source>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4337"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Możesz teraz zamknąć tą stronę i wrócić do Mergin Maps</translation>
+        <source>You can now close this page and return to KFields</source>
+        <translation>Możesz teraz zamknąć tą stronę i wrócić do KFields</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4363"/>

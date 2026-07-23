@@ -163,10 +163,10 @@ jobs:
         run: |
           mv \
             ${{ github.workspace }}/build-mm/app/android-build/build/outputs/apk/release/android-build-release-signed.apk \
-            ${{ github.workspace }}/merginmaps-fork-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
+            ${{ github.workspace }}/kfields-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
 
       - name: Upload APK to Artifacts
         uses: actions/upload-artifact@v6
         with:
-          path: ${{ github.workspace }}/merginmaps-fork-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
-          name: Mergin Maps fork ${{ github.run_number }} APK [${{ env.ANDROID_ABI }}]
+          path: ${{ github.workspace }}/kfields-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
+          name: KFields ${{ github.run_number }} APK [${{ env.ANDROID_ABI }}]

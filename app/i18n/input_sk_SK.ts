@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="229"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps potrebuje prístup k úložisku, aby bolo možné načítať obrázky z galérie</translation>
+        <source>KFields needs a storage permission in order to load pictures from gallery</source>
+        <translation>KFields potrebuje prístup k úložisku, aby bolo možné načítať obrázky z galérie</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="247"/>
@@ -295,18 +295,18 @@ a preto nebude pridaný do projektu.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Chýbajú požadované PROJ shift grid model súbory: %1. Ak ide o prvé spustenie projektu, prosím reštartujte Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Chýbajú požadované PROJ shift grid model súbory: %1. Ak ide o prvé spustenie projektu, prosím reštartujte KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Nepodarilo sa vykonať PROJ operáciu. Ak ide o prvé spustenie projektu, prosím reštartujte Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart KFields.</source>
+        <translation>Nepodarilo sa vykonať PROJ operáciu. Ak ide o prvé spustenie projektu, prosím reštartujte KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Chýbajú požadované PROJ shift grid model súbory: %1. Ak ide o prvé spustenie projektu, prosím reštartujte Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Chýbajú požadované PROJ shift grid model súbory: %1. Ak ide o prvé spustenie projektu, prosím reštartujte KFields.</translation>
     </message>
 </context>
 <context>
@@ -3040,7 +3040,7 @@ a preto nebude pridaný do projektu.</translation>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="21"/>
         <source>We&apos;ve been busy making the app even better! This update brings a fresh look and improved navigation, making it faster to find what you need. Take a look around!</source>
-        <translation>Vylepšovali sme Mergin Maps! Táto aktualizácia prináša nový vzhľad a vylepšenú navigáciu, vďaka čomu rýchlejšie nájdete to, čo potrebujete. Vyskúšajte sami!</translation>
+        <translation>Vylepšovali sme KFields! Táto aktualizácia prináša nový vzhľad a vylepšenú navigáciu, vďaka čomu rýchlejšie nájdete to, čo potrebujete. Vyskúšajte sami!</translation>
     </message>
     <message>
         <location filename="../qml/dialogs/MMWelcomeToNewDesignDialog.qml" line="22"/>
@@ -3229,7 +3229,7 @@ povoľuje maximálne %1 stiahnutých projektov.</translation>
     <message>
         <location filename="../../core/merginapi.cpp" line="1957"/>
         <source>Project detached from the server</source>
-        <translation>Projekt bol odpojený z Mergin</translation>
+        <translation>Projekt bol odpojený z KFields</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4265"/>
@@ -3243,8 +3243,8 @@ povoľuje maximálne %1 stiahnutých projektov.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4438"/>
-        <source>You can now close this page and return to Mergin Maps</source>
-        <translation>Teraz môžte túto stránku zavrieť a vrátiť sa do Mergin Maps</translation>
+        <source>You can now close this page and return to KFields</source>
+        <translation>Teraz môžte túto stránku zavrieť a vrátiť sa do KFields</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="4464"/>

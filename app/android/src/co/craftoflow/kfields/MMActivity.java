@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package uk.co.lutraconsulting;
+package co.craftoflow.kfields;
 
 import org.qtproject.qt.android.bindings.QtActivity;
 
@@ -172,7 +172,7 @@ public class MMActivity extends QtActivity
 
     try 
     {
-      Uri fileUri = FileProvider.getUriForFile( this, "uk.co.lutraconsulting.fileprovider", file );
+      Uri fileUri = FileProvider.getUriForFile( this, "co.craftoflow.kfields.fileprovider", file );
 
       showFileIntent.setData( fileUri );
 

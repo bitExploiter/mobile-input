@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package uk.co.lutraconsulting;
+package co.craftoflow.kfields;
 
 import android.app.Activity;
 import android.hardware.Sensor;

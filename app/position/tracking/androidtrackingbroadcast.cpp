@@ -95,9 +95,9 @@ bool AndroidTrackingBroadcast::unregisterBroadcastPrivate()
 void AndroidTrackingBroadcast::sendAliveRequestAsyncPrivate()
 {
   auto activity = QJniObject( QNativeInterface::QAndroidApplication::context() );
-  QAndroidIntent serviceIntent( activity.object(), "uk/co/lutraconsulting/PositionTrackingService" );
+  QAndroidIntent serviceIntent( activity.object(), "co/craftoflow/kfields/PositionTrackingService" );
 
-  serviceIntent.putExtra( QStringLiteral( "uk.co.lutraconsulting.tracking.alive" ), true );
+  serviceIntent.putExtra( QStringLiteral( "co.craftoflow.kfields.tracking.alive" ), true );
 
   QJniObject result = activity.callObjectMethod(
                         "startService",

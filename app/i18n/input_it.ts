@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="255"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps necessita dell&apos;autorizzazione all&apos;archiviazione per caricare le immagini dalla galleria</translation>
+        <source>KFields needs a storage permission in order to load pictures from gallery</source>
+        <translation>KFields necessita dell&apos;autorizzazione all&apos;archiviazione per caricare le immagini dalla galleria</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="273"/>
@@ -191,18 +191,18 @@ Non verrà aggiunto al progetto.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Errore durante la creazione di un&apos;operazione PROJ personalizzata. Per un progetto appena scaricato si prega di riavviare Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart KFields.</source>
+        <translation>Errore durante la creazione di un&apos;operazione PROJ personalizzata. Per un progetto appena scaricato si prega di riavviare KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Il PROJ datum shift grid manca:% 1. Per il progetto appena scaricato, riavviare KFields.</translation>
     </message>
 </context>
 <context>
@@ -2684,7 +2684,7 @@ consente solo fino a %1 progetti scaricati.</translation>
     <message>
         <location filename="../../core/merginapi.cpp" line="874"/>
         <source>Marketing source cannot be empty</source>
-        <translation>La fonte dell&apos;informazione su Mergin Maps non può essere vuota</translation>
+        <translation>La fonte dell&apos;informazione su KFields non può essere vuota</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="882"/>
@@ -2721,7 +2721,7 @@ consente solo fino a %1 progetti scaricati.</translation>
     <message>
         <location filename="../../core/merginapi.cpp" line="1337"/>
         <source>New registrations are not allowed on the selected server. Please check with your administrator.</source>
-        <translation>Non sono consentite nuove registrazioni sul server Mergin selezionato. Per favore controlla con il tuo amministratore.</translation>
+        <translation>Non sono consentite nuove registrazioni sul server KFields selezionato. Per favore controlla con il tuo amministratore.</translation>
     </message>
     <message>
         <location filename="../../core/merginapi.cpp" line="1369"/>
@@ -3073,7 +3073,7 @@ consente solo fino a %1 progetti scaricati.</translation>
     <message>
         <location filename="../qml/main.qml" line="972"/>
         <source>Failed to communicate with server. Try improving your network connection.</source>
-        <translation>Impossibile comunicare con Mergin. Prova a migliorare la qualità della tua connessione</translation>
+        <translation>Impossibile comunicare con KFields. Prova a migliorare la qualità della tua connessione</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="1023"/>

@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package uk.co.lutraconsulting;
+package co.craftoflow.kfields;
 
 import android.os.Bundle;
 import androidx.exifinterface.media.ExifInterface;

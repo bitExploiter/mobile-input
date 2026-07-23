@@ -96,8 +96,8 @@
     </message>
     <message>
         <location filename="../androidutils.cpp" line="267"/>
-        <source>Mergin Maps needs a storage permission in order to load pictures from gallery</source>
-        <translation>Mergin Maps potrebuje dostop do shrambe za uporabo slik iz galerije</translation>
+        <source>KFields needs a storage permission in order to load pictures from gallery</source>
+        <translation>KFields potrebuje dostop do shrambe za uporabo slik iz galerije</translation>
     </message>
     <message>
         <location filename="../androidutils.cpp" line="285"/>
@@ -191,18 +191,18 @@ V projekt ne bo dodano.</translation>
     <name>InputProjUtils</name>
     <message>
         <location filename="../inputprojutils.cpp" line="77"/>
-        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Manjka zahtevan vertikalni zamik za PROJ : %1. Za novo prenešene projekte prosimo ponovno odpri Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grid: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Manjka zahtevan vertikalni zamik za PROJ : %1. Za novo prenešene projekte prosimo ponovno odpri KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="98"/>
-        <source>Error creating custom PROJ operation. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Napaka pri kreiranju posebne PROJ operacije. Za novo prenešene projekte prosimo ponovno odpri Mergin Maps.</translation>
+        <source>Error creating custom PROJ operation. For newly downloaded project please restart KFields.</source>
+        <translation>Napaka pri kreiranju posebne PROJ operacije. Za novo prenešene projekte prosimo ponovno odpri KFields.</translation>
     </message>
     <message>
         <location filename="../inputprojutils.cpp" line="108"/>
-        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart Mergin Maps.</source>
-        <translation>Manjka zahtevan PROJ vertikalni sistem: %1. Za novo prenešene projekte prosimo ponovno odpri Mergin Maps.</translation>
+        <source>Missing required PROJ datum shift grids: %1. For newly downloaded project please restart KFields.</source>
+        <translation>Manjka zahtevan PROJ vertikalni sistem: %1. Za novo prenešene projekte prosimo ponovno odpri KFields.</translation>
     </message>
 </context>
 <context>
@@ -2943,7 +2943,7 @@ omogoča do %1 prenešenih projektov.</translation>
     <message>
         <location filename="../qml/main.qml" line="887"/>
         <source>Failed to communicate with server. Try improving your network connection.</source>
-        <translation>Napaka pri povezavi z Merginom. Poskusi izboljšati omrežno povezavo.</translation>
+        <translation>Napaka pri povezavi s KFields. Poskusi izboljšati omrežno povezavo.</translation>
     </message>
     <message>
         <location filename="../qml/main.qml" line="938"/>
