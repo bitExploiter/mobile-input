@@ -1,0 +1,172 @@
+name: Android Fork Build (unofficial)
+
+# Adapted from android.yml to run on a personal fork:
+# - no MerginMaps org secrets required
+# - self-generated debug keystore for signing
+# - vcpkg binaries cached in GitHub Actions cache (first run is slow, ~3-5h;
+#   if it hits the 6h job limit, just re-run — it resumes from cache)
+# - arm64-v8a APK only, no AAB, no store deployment
+
+on:
+  workflow_dispatch:
+  push:
+    branches:
+      - 'fork-build/**'
+
+concurrency:
+  group: ci-${{github.ref}}-android-fork
+  cancel-in-progress: true
+
+jobs:
+  android_build:
+    runs-on: macos-26
+    env:
+      NDK_VERSION_FULL: r27c
+      JDK_VERSION: 17
+      SDK_PLATFORM: android-36
+      SDK_BUILD_TOOLS: 36.0.0
+      CMAKE_VERSION: '4.3.2'
+      VCPKG_BINARY_SOURCES: 'clear;x-gha,readwrite'
+      QT_ANDROID_KEYSTORE_ALIAS: fork
+      QT_ANDROID_KEYSTORE_KEY_PASS: forkbuild123
+      QT_ANDROID_KEYSTORE_STORE_PASS: forkbuild123
+      XC_VERSION: ${{ '26.4.1' }}
+      VCPKG_ROOT: '${{ github.workspace }}/vcpkg'
+      TRIPLET: 'arm64-android'
+      ANDROID_ABI: 'arm64-v8a'
+
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          path: mm
+
+      - name: Delete unused XC versions to reclaim disk space
+        shell: bash
+        run: |
+          find /Applications/Xcode_* -maxdepth 0 -type d ! -name 'Xcode_${{ env.XC_VERSION }}.app' -exec rm -rf {} \;
+
+      - name: Install Build Dependencies
+        run: |
+          brew uninstall cmake
+          brew install automake bison flex gnu-sed autoconf-archive libtool gettext lcov openssl
+          echo $(brew --prefix bison)/bin >> $GITHUB_PATH
+          echo $(brew --prefix flex)/bin >> $GITHUB_PATH
+          echo $(brew --prefix gettext)/bin >> $GITHUB_PATH
+
+      - name: Install CMake and Ninja
+        uses: lukka/get-cmake@latest
+        with:
+          cmakeVersion: ${{ env.CMAKE_VERSION }}
+
+      - name: Setup XCode
+        uses: maxim-lobanov/setup-xcode@v1.7.0
+        with:
+          xcode-version: ${{ env.XC_VERSION }}
+
+      - name: Export GitHub Actions cache environment variables
+        uses: actions/github-script@v7
+        with:
+          script: |
+            core.exportVariable('ACTIONS_CACHE_URL', process.env.ACTIONS_CACHE_URL || '');
+            core.exportVariable('ACTIONS_RESULTS_URL', process.env.ACTIONS_RESULTS_URL || '');
+            core.exportVariable('ACTIONS_RUNTIME_TOKEN', process.env.ACTIONS_RUNTIME_TOKEN || '');
+
+      - name: ccache
+        uses: hendrikmuhs/ccache-action@v1.2
+        with:
+          key: ccache-fork-${{ env.TRIPLET }}
+          max-size: 200M
+
+      - uses: nttld/setup-ndk@v1
+        id: setup-ndk
+        with:
+          ndk-version: ${{ env.NDK_VERSION_FULL }}
+          add-to-path: true
+
+      - name: Set up JDK
+        uses: actions/setup-java@v5
+        with:
+          java-version: ${{ env.JDK_VERSION }}
+          distribution: zulu
+
+      - name: Setup Android SDK
+        uses: android-actions/setup-android@v4
+        with:
+          packages: ''
+
+      - name: Install Android Tools
+        run: |
+          sdkmanager --verbose "platforms;${SDK_PLATFORM}" "build-tools;${SDK_BUILD_TOOLS}" tools platform-tools
+
+      - name: Generate development keystore
+        run: |
+          keytool -genkey -v \
+            -keystore ${{ github.workspace }}/fork.keystore \
+            -alias ${{ env.QT_ANDROID_KEYSTORE_ALIAS }} \
+            -keyalg RSA -keysize 2048 -validity 10000 \
+            -storepass ${{ env.QT_ANDROID_KEYSTORE_STORE_PASS }} \
+            -keypass ${{ env.QT_ANDROID_KEYSTORE_KEY_PASS }} \
+            -dname "CN=ForkBuild, OU=Dev, O=Dev, L=Dev, S=Dev, C=US"
+          echo "QT_ANDROID_KEYSTORE_PATH=${{ github.workspace }}/fork.keystore" >> $GITHUB_ENV
+
+      - name: Install vcpkg
+        shell: bash
+        run: |
+          mkdir -p "${{ env.VCPKG_ROOT }}"
+          cd "${{ env.VCPKG_ROOT }}"
+          git init
+          git remote add origin https://github.com/microsoft/vcpkg.git
+          git pull origin master
+          VCPKG_TAG=`cat ${{ github.workspace }}/mm/VCPKG_BASELINE`
+          git checkout ${VCPKG_TAG}
+          chmod +x ./bootstrap-vcpkg.sh
+          ./bootstrap-vcpkg.sh
+
+      - name: Configure app
+        env:
+          ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+        run: |
+          mkdir -p ${{ github.workspace }}/build-mm
+          cd ${{ github.workspace }}/build-mm
+
+          export PATH=${{ env.VCPKG_ROOT }}:$PATH
+          export ANDROID_ABI=${{ env.ANDROID_ABI }}
+
+          cmake \
+            -DCMAKE_BUILD_TYPE=Release \
+            -DANDROID_SDK_ROOT=${ANDROID_SDK_ROOT} \
+            -DVCPKG_HOST_TRIPLET=arm64-osx \
+            -DVCPKG_TARGET_TRIPLET="${{ env.TRIPLET }}" \
+            -DVCPKG_INSTALL_OPTIONS="--allow-unsupported" \
+            -DANDROID_ABI=${{ env.ANDROID_ABI }} \
+            -DQT_ANDROID_ABIS=${{ env.ANDROID_ABI }} \
+            -DQT_ANDROID_SIGN_APK=Yes \
+            -DUSE_MM_SERVER_API_KEY=No \
+            -DUSE_KEYCHAIN=No \
+            -DCMAKE_TOOLCHAIN_FILE:PATH="${{ env.VCPKG_ROOT }}/scripts/buildsystems/vcpkg.cmake" \
+            -GNinja \
+            -DCMAKE_CXX_COMPILER_LAUNCHER=ccache \
+            -S ../mm \
+            -B ./
+
+      - name: Build APK
+        env:
+          ANDROID_NDK_HOME: ${{ steps.setup-ndk.outputs.ndk-path }}
+        run: |
+          cd ${{ github.workspace }}/build-mm
+          ninja apk
+
+          echo "APKs:"
+          find . | grep .apk
+
+      - name: Rename APK artefact
+        run: |
+          mv \
+            ${{ github.workspace }}/build-mm/app/android-build/build/outputs/apk/release/android-build-release-signed.apk \
+            ${{ github.workspace }}/merginmaps-fork-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
+
+      - name: Upload APK to Artifacts
+        uses: actions/upload-artifact@v6
+        with:
+          path: ${{ github.workspace }}/merginmaps-fork-${{ github.run_number }}-${{ env.ANDROID_ABI }}.apk
+          name: Mergin Maps fork ${{ github.run_number }} APK [${{ env.ANDROID_ABI }}]
