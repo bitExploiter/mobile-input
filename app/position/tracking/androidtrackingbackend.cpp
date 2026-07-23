@@ -54,7 +54,7 @@ AndroidTrackingBackend::~AndroidTrackingBackend()
 
   // stop the foreground service
   auto activity = QJniObject( QNativeInterface::QAndroidApplication::context() );
-  QAndroidIntent serviceIntent( activity.object(), "co/craftoflow/kfields/PositionTrackingService" );
+  QAndroidIntent serviceIntent( activity.object(), "co/cartoflow/kfields/PositionTrackingService" );
 
   activity.callMethod<jboolean>(
     "stopService",
@@ -200,10 +200,10 @@ void AndroidTrackingBackend::setupForegroundUpdates()
   }
 
   auto activity = QJniObject( QNativeInterface::QAndroidApplication::context() );
-  QAndroidIntent serviceIntent( activity.object(), "co/craftoflow/kfields/PositionTrackingService" );
+  QAndroidIntent serviceIntent( activity.object(), "co/cartoflow/kfields/PositionTrackingService" );
 
-  serviceIntent.putExtra( QStringLiteral( "co.craftoflow.kfields.tracking.distanceInterval" ), mDistanceFilter );
-  serviceIntent.putExtra( QStringLiteral( "co.craftoflow.kfields.tracking.timeInterval" ), mUpdateInterval );
+  serviceIntent.putExtra( QStringLiteral( "co.cartoflow.kfields.tracking.distanceInterval" ), mDistanceFilter );
+  serviceIntent.putExtra( QStringLiteral( "co.cartoflow.kfields.tracking.timeInterval" ), mUpdateInterval );
 
   QJniObject result = activity.callObjectMethod(
                         "startService",

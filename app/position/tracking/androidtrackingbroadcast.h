@@ -82,7 +82,7 @@ class AndroidTrackingBroadcast : public QObject
 
     explicit AndroidTrackingBroadcast( QObject *parent = nullptr )
     {
-      mBroadcastReceiver = QJniObject( "co/craftoflow/kfields/PositionTrackingBroadcastMiddleware" );
+      mBroadcastReceiver = QJniObject( "co/cartoflow/kfields/PositionTrackingBroadcastMiddleware" );
     }
 
     bool registerBroadcastPrivate();

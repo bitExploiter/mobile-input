@@ -95,9 +95,9 @@ bool AndroidTrackingBroadcast::unregisterBroadcastPrivate()
 void AndroidTrackingBroadcast::sendAliveRequestAsyncPrivate()
 {
   auto activity = QJniObject( QNativeInterface::QAndroidApplication::context() );
-  QAndroidIntent serviceIntent( activity.object(), "co/craftoflow/kfields/PositionTrackingService" );
+  QAndroidIntent serviceIntent( activity.object(), "co/cartoflow/kfields/PositionTrackingService" );
 
-  serviceIntent.putExtra( QStringLiteral( "co.craftoflow.kfields.tracking.alive" ), true );
+  serviceIntent.putExtra( QStringLiteral( "co.cartoflow.kfields.tracking.alive" ), true );
 
   QJniObject result = activity.callObjectMethod(
                         "startService",

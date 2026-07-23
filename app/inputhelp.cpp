@@ -17,10 +17,10 @@
 #include <QNetworkReply>
 #include <QSysInfo>
 
-const QString helpRoot = QStringLiteral( "https://craftoflow.co/docs" );
-const QString helpDeskMail = QStringLiteral( "support@craftoflow.co" );
-const QString mmWeb = QStringLiteral( "https://craftoflow.co" );
-const QString changelogRss = QStringLiteral( "https://craftoflow.co/rss/changelog.xml" );
+const QString helpRoot = QStringLiteral( "https://cartoflow.co/docs" );
+const QString helpDeskMail = QStringLiteral( "support@cartoflow.co" );
+const QString mmWeb = QStringLiteral( "https://cartoflow.co" );
+const QString changelogRss = QStringLiteral( "https://cartoflow.co/rss/changelog.xml" );
 
 const QString utmTagHelp = QStringLiteral( "?utm_source=input-help&utm_medium=help&utm_campaign=input" );
 const QString utmTagSubscription = QStringLiteral( "?utm_source=input-subs&utm_medium=subs&utm_campaign=input" );

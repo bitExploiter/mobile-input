@@ -395,8 +395,8 @@ int main( int argc, char *argv[] )
 
   const QString version = CoreUtils::appVersion();
   // Set up the QSettings environment must be done after qapp is created
-  QCoreApplication::setOrganizationName( "Craftoflow" );
-  QCoreApplication::setOrganizationDomain( "craftoflow.co" );
+  QCoreApplication::setOrganizationName( "Cartoflow" );
+  QCoreApplication::setOrganizationDomain( "cartoflow.co" );
   QCoreApplication::setApplicationName( "KFields" ); // used by QSettings
   QCoreApplication::setApplicationVersion( version );
 

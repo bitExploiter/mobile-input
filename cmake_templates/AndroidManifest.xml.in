@@ -42,7 +42,7 @@
         android:icon="@mipmap/ic_appicon"
         android:roundIcon="@mipmap/ic_appicon_round" >
         <activity
-            android:name="co.craftoflow.kfields.MMActivity"
+            android:name="co.cartoflow.kfields.MMActivity"
             android:configChanges="orientation|uiMode|screenLayout|screenSize|smallestScreenSize|layoutDirection|locale|fontScale|keyboard|keyboardHidden|navigation|mcc|mnc|density"
             android:launchMode="singleTop"
             android:screenOrientation="unspecified"
@@ -79,9 +79,9 @@
 
         <!-- Activity Android native camera -->
         <activity
-            android:name="co.craftoflow.kfields.CameraActivity"
+            android:name="co.cartoflow.kfields.CameraActivity"
             android:label="KFields"
-            android:parentActivityName="co.craftoflow.kfields.MMActivity"
+            android:parentActivityName="co.cartoflow.kfields.MMActivity"
             android:configChanges="screenLayout|orientation|screenSize"
             >
              <meta-data android:name="android.app.lib_name" android:value="-- %%INSERT_APP_LIB_NAME%% --" />
@@ -89,7 +89,7 @@
 
         <provider
             android:name="androidx.core.content.FileProvider"
-            android:authorities="co.craftoflow.kfields.fileprovider"
+            android:authorities="co.cartoflow.kfields.fileprovider"
             android:exported="false"
             android:grantUriPermissions="true"
             >

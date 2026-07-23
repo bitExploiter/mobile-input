@@ -43,7 +43,7 @@ android {
      * Changing them manually might break the compilation!
      *******************************************************/
 
-    namespace 'co.craftoflow.kfields'
+    namespace 'co.cartoflow.kfields'
     compileSdkVersion androidCompileSdkVersion
     buildToolsVersion androidBuildToolsVersion
     ndkVersion = androidNdkVersion

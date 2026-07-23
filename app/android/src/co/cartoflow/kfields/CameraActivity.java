@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package co.craftoflow.kfields;
+package co.cartoflow.kfields;
 
 import java.text.SimpleDateFormat;
 import java.io.File;
@@ -34,8 +34,8 @@ import androidx.core.content.FileProvider;
 import android.hardware.SensorManager;
 import android.hardware.camera2.CameraManager;
 
-import co.craftoflow.kfields.EXIFUtils;
-import co.craftoflow.kfields.OrientationSensor;
+import co.cartoflow.kfields.EXIFUtils;
+import co.cartoflow.kfields.OrientationSensor;
 
 public class CameraActivity extends Activity {
     private static final String TAG = "Camera Activity";
@@ -73,7 +73,7 @@ public class CameraActivity extends Activity {
             // Continue only if the File was successfully created
             if (photoFile != null) {
                 Uri photoURI = FileProvider.getUriForFile(this,
-                        "co.craftoflow.kfields.fileprovider",
+                        "co.cartoflow.kfields.fileprovider",
                         photoFile);
 
                 takePictureIntent.putExtra(MediaStore.EXTRA_OUTPUT, photoURI);

@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package co.craftoflow.kfields;
+package co.cartoflow.kfields;
 
 import android.Manifest;
 import android.os.Build;
@@ -31,7 +31,7 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.Locale;
 
-import co.craftoflow.kfields.PositionTrackingBroadcastMiddleware;
+import co.cartoflow.kfields.PositionTrackingBroadcastMiddleware;
 
 import java.util.Timer;
 import java.util.TimerTask;
@@ -214,12 +214,12 @@ public class PositionTrackingService extends Service implements LocationListener
             long timeInterval = MIN_TIME_BW_UPDATES;
             long distanceInterval = MIN_DISTANCE_CHANGE_FOR_UPDATES;
 
-            if ( intent.hasExtra( "co.craftoflow.kfields.tracking.timeInterval" ) ) {
-                timeInterval = (long) intent.getDoubleExtra( "co.craftoflow.kfields.tracking.timeInterval", 1000 );
+            if ( intent.hasExtra( "co.cartoflow.kfields.tracking.timeInterval" ) ) {
+                timeInterval = (long) intent.getDoubleExtra( "co.cartoflow.kfields.tracking.timeInterval", 1000 );
             }
 
-            if ( intent.hasExtra( "co.craftoflow.kfields.tracking.distanceInterval" ) ) {
-                distanceInterval = (long) intent.getDoubleExtra( "co.craftoflow.kfields.tracking.distanceInterval", 1 );
+            if ( intent.hasExtra( "co.cartoflow.kfields.tracking.distanceInterval" ) ) {
+                distanceInterval = (long) intent.getDoubleExtra( "co.cartoflow.kfields.tracking.distanceInterval", 1 );
             }
 
             locationManager.requestLocationUpdates(

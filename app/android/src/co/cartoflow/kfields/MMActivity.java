@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package co.craftoflow.kfields;
+package co.cartoflow.kfields;
 
 import org.qtproject.qt.android.bindings.QtActivity;
 
@@ -172,7 +172,7 @@ public class MMActivity extends QtActivity
 
     try 
     {
-      Uri fileUri = FileProvider.getUriForFile( this, "co.craftoflow.kfields.fileprovider", file );
+      Uri fileUri = FileProvider.getUriForFile( this, "co.cartoflow.kfields.fileprovider", file );
 
       showFileIntent.setData( fileUri );
 

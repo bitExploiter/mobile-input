@@ -7,7 +7,7 @@
  *                                                                         *
  ***************************************************************************/
 
-package co.craftoflow.kfields;
+package co.cartoflow.kfields;
 
 import android.app.Activity;
 import android.hardware.Sensor;
